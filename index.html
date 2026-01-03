@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SURYA FITNESS | Premium Fitness</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Oswald:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">SURYA <span class="accent">FITNESS</span></a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#trainers">Trainers</a></li>
+                <li><a href="#membership">Membership</a></li>
+                <li><a href="#contact" class="btn-nav">Join Now</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h4 class="fade-in-up delay-1">Welcome to Surya Fitness</h4>
+            <h1 class="fade-in-up delay-2">Build Your Body<br><span class="outline-text">Build Your Confidence</span>
+            </h1>
+            <p class="fade-in-up delay-3">Join the best fitness community. Strength, discipline, and a healthy lifestyle
+                await you.</p>
+            <div class="hero-btns fade-in-up delay-4">
+                <a href="#membership" class="btn btn-primary">Join Now <i class="fas fa-arrow-right"></i></a>
+                <a href="#about" class="btn btn-secondary">About Us</a>
+            </div>
+        </div>
+
+        <!-- Decoration / Dynamic Elements -->
+        <div class="hero-shape shape-1"></div>
+        <div class="hero-shape shape-2"></div>
+    </header>
+
+    <!-- About Us Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h4 class="sub-heading">Who We Are</h4>
+                <h2>About <span class="accent">Surya Fitness</span></h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="about-content" style="text-align: center; max-width: 800px; margin: 0 auto;">
+                <p>At Surya Fitness, we believe in the power of discipline and strength. Our mission is to provide a
+                    world-class training environment where you can push your limits and achieve your fitness goals.
+                    Whether you are a beginner or a pro, we are here to support your journey towards a healthier
+                    lifestyle.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h4 class="sub-heading">Why Choose Us</h4>
+                <h2>Push Your <span class="accent">Limits</span></h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="icon-box">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Modern Equipment</h3>
+                    <p>State-of-the-art machines designed to target every muscle group efficiently and safely.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon-box">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Cardio Center</h3>
+                    <p>Treadmills, rowers, and bikes equipped with performance tracking screens.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon-box">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Group Classes</h3>
+                    <p>High-energy group sessions ranging from HIIT to Yoga, led by expert instructors.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon-box">
+                        <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <h3>Nutrition Plans</h3>
+                    <p>Personalized diet plans to fuel your workouts and maximize your results.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BMI Calculator Section -->
+    <section id="calculator" class="section calc-section">
+        <div class="container">
+            <div class="calc-container">
+                <div class="calc-content">
+                    <h2>Calculate Your <span class="accent">BMI</span></h2>
+                    <p>Find out your Body Mass Index (BMI) to understand your health status and set realistic fitness
+                        goals.</p>
+
+                    <form id="bmi-form">
+                        <div class="input-group">
+                            <input type="number" id="feet" placeholder="Height (Feet)" required>
+                            <input type="number" id="inches" placeholder="Inches" required>
+                        </div>
+                        <div class="input-group">
+                            <input type="number" id="weight" placeholder="Weight (kg)" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Calculate Now</button>
+                    </form>
+
+                    <div id="bmi-result" class="result-box">
+                        <span class="bmi-value">--.-</span>
+                        <span class="bmi-status">Enter your details</span>
+                    </div>
+                </div>
+                <div class="calc-image">
+                    <!-- CSS Shape Representation instead of generic image if needed -->
+                    <div class="circle-shape"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h4 class="sub-heading">Class Timetable</h4>
+                <h2>Weekly <span class="accent">Schedule</span></h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="schedule-container">
+                <div class="schedule-tabs">
+                    <button class="tab-btn active" data-target="monday">Mon</button>
+                    <button class="tab-btn" data-target="tuesday">Tue</button>
+                    <button class="tab-btn" data-target="wednesday">Wed</button>
+                    <button class="tab-btn" data-target="thursday">Thu</button>
+                    <button class="tab-btn" data-target="friday">Fri</button>
+                    <button class="tab-btn" data-target="saturday">Sat</button>
+                </div>
+
+                <div class="schedule-content">
+                    <!-- Monday -->
+                    <div id="monday" class="schedule-day active">
+                        <div class="class-item">
+                            <span class="time">06:00 AM</span>
+                            <div class="class-info">
+                                <h4>Morning Cardio</h4>
+                                <p>Trainer: Alex</p>
+                            </div>
+                            <span class="duration">45 min</span>
+                        </div>
+                        <div class="class-item">
+                            <span class="time">09:00 AM</span>
+                            <div class="class-info">
+                                <h4>Body Pump</h4>
+                                <p>Trainer: Sarah</p>
+                            </div>
+                            <span class="duration">60 min</span>
+                        </div>
+                        <div class="class-item">
+                            <span class="time">06:00 PM</span>
+                            <div class="class-info">
+                                <h4>CrossFit</h4>
+                                <p>Trainer: Mike</p>
+                            </div>
+                            <span class="duration">60 min</span>
+                        </div>
+                    </div>
+
+                    <!-- Tuesday -->
+                    <div id="tuesday" class="schedule-day">
+                        <div class="class-item">
+                            <span class="time">07:00 AM</span>
+                            <div class="class-info">
+                                <h4>Yoga Flow</h4>
+                                <p>Trainer: Emma</p>
+                            </div>
+                            <span class="duration">60 min</span>
+                        </div>
+                        <div class="class-item">
+                            <span class="time">05:00 PM</span>
+                            <div class="class-info">
+                                <h4>Boxing</h4>
+                                <p>Trainer: John</p>
+                            </div>
+                            <span class="duration">45 min</span>
+                        </div>
+                    </div>
+
+                    <!-- Wednesday -->
+                    <div id="wednesday" class="schedule-day">
+                        <div class="class-item">
+                            <span class="time">06:00 AM</span>
+                            <div class="class-info">
+                                <h4>HIIT Blast</h4>
+                                <p>Trainer: Alex</p>
+                            </div>
+                            <span class="duration">30 min</span>
+                        </div>
+                        <div class="class-item">
+                            <span class="time">06:00 PM</span>
+                            <div class="class-info">
+                                <h4>Power Lifting</h4>
+                                <p>Trainer: David</p>
+                            </div>
+                            <span class="duration">90 min</span>
+                        </div>
+                    </div>
+
+                    <!-- Thursday -->
+                    <div id="thursday" class="schedule-day">
+                        <div class="class-item">
+                            <span class="time">08:00 AM</span>
+                            <div class="class-info">
+                                <h4>Pilates</h4>
+                                <p>Trainer: Emma</p>
+                            </div>
+                            <span class="duration">45 min</span>
+                        </div>
+                    </div>
+
+                    <!-- Friday -->
+                    <div id="friday" class="schedule-day">
+                        <div class="class-item">
+                            <span class="time">06:00 PM</span>
+                            <div class="class-info">
+                                <h4>Zumba</h4>
+                                <p>Trainer: Sarah</p>
+                            </div>
+                            <span class="duration">60 min</span>
+                        </div>
+                    </div>
+
+                    <!-- Saturday -->
+                    <div id="saturday" class="schedule-day">
+                        <div class="class-item">
+                            <span class="time">10:00 AM</span>
+                            <div class="class-info">
+                                <h4>Open Gym</h4>
+                                <p>All Trainers</p>
+                            </div>
+                            <span class="duration">120 min</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section id="trainers" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h4 class="sub-heading">Certified Trainers</h4>
+                <h2>Meet The <span class="accent">Team</span></h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="trainers-grid">
+                <div class="trainer-card">
+                    <div class="trainer-img">
+                        <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Trainer 1">
+                        <div class="trainer-overlay">
+                            <div class="social-links">
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Mike Ross</h3>
+                        <p>CrossFit Expert</p>
+                    </div>
+                </div>
+
+                <div class="trainer-card">
+                    <div class="trainer-img">
+                        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Trainer 2">
+                        <div class="trainer-overlay">
+                            <div class="social-links">
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Sarah Lee</h3>
+                        <p>Yoga & Pilates</p>
+                    </div>
+                </div>
+
+                <div class="trainer-card">
+                    <div class="trainer-img">
+                        <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Trainer 3">
+                        <div class="trainer-overlay">
+                            <div class="social-links">
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>David Khan</h3>
+                        <p>Strength Coach</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership Section -->
+    <section id="membership" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h4 class="sub-heading">Pricing Plans</h4>
+                <h2>Join The <span class="accent">Club</span></h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Monthly Plan -->
+                <div class="pricing-card">
+                    <div class="plan-header">
+                        <h3>Monthly Plan</h3>
+                        <div class="price">
+                            <span class="currency">₹</span>
+                            <span class="amount">1500</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Gym Access</li>
+                        <li><i class="fas fa-check"></i> Cardio & Weights</li>
+                        <li><i class="fas fa-check"></i> Locker Access</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary select-plan" data-plan="Monthly">Join Now</a>
+                </div>
+
+                <!-- Quarterly Plan -->
+                <div class="pricing-card featured">
+                    <div class="popular-tag">Best Value</div>
+                    <div class="plan-header">
+                        <h3>Quarterly Plan</h3>
+                        <div class="price">
+                            <span class="currency">₹</span>
+                            <span class="amount">4000</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> All Monthly Benefits</li>
+                        <li><i class="fas fa-check"></i> Diet Consultation</li>
+                        <li><i class="fas fa-check"></i> 1 Personal Training Session</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary select-plan" data-plan="Quarterly">Join Now</a>
+                </div>
+
+                <!-- Annual Plan -->
+                <div class="pricing-card">
+                    <div class="plan-header">
+                        <h3>Annual Plan</h3>
+                        <div class="price">
+                            <span class="currency">₹</span>
+                            <span class="amount">12000</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> All Quarterly Benefits</li>
+                        <li><i class="fas fa-check"></i> Unlimited Personal Training Support</li>
+                        <li><i class="fas fa-check"></i> Free Merchandise</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary select-plan" data-plan="Annual">Join Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h4 class="sub-heading">Get In Touch</h4>
+                <h2>Contact <span class="accent">Us</span></h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>Surya Fitness, Main Road, City Center</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>contact@suryafitness.com</p>
+                        </div>
+                    </div>
+                    <!-- Google Map Placeholder -->
+                    <div class="map-placeholder"
+                        style="width: 100%; height: 200px; background: #222; margin-top: 20px; display: flex; align-items: center; justify-content: center; color: #666; border: 1px solid #333;">
+                        <p><i class="fas fa-map-marked-alt"></i> Google Map Placeholder</p>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="join-form">
+                    <h3 style="color: white; margin-bottom: 20px;">Membership Form</h3>
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Full Name" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="number" id="age" placeholder="Age" required style="margin-bottom: 20px;">
+                        <select id="gender" required
+                            style="width: 100%; padding: 15px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 4px; color: #e0e0e0; margin-bottom: 20px;">
+                            <option value="" disabled selected>Gender</option>
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" placeholder="Phone Number" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="plan" required
+                            style="width: 100%; padding: 15px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 4px; color: #e0e0e0;">
+                            <option value="" disabled selected>Select Preferred Plan</option>
+                            <option value="Monthly">Monthly Plan</option>
+                            <option value="Quarterly">Quarterly Plan</option>
+                            <option value="Annual">Annual Plan</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Submit Membership Request</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <a href="#" class="logo">SURYA <span class="accent">FITNESS</span></a>
+                <p>&copy; 2026 Surya Fitness. All rights reserved.</p>
+            </div>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
